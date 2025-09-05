@@ -22,7 +22,7 @@ function Header({pagina, setPagina}) {
   return (
     <View style={styles.header}>
       <Text style={styles.headerTitle}>Honda Civic Motors</Text>
-       <View style={StyleSheet.nav}>
+       <View style={styles.nav}>
         {['home','sobre','servicos','contato'].map((p) => (
           <TouchableOpacity
             key={p}
@@ -119,16 +119,20 @@ function Footer() {
 }
  const styles = StyleSheet.create({
   container: {flex: 1,backgroundColor: '#f4f7fa'},
-  header: {backgroundColor: '#004080',padding: 40,alignItems: 'center',alignContent: 'center'},
+  header: {backgroundColor: '#004080',padding: 15,alignItems: 'center',alignContent: 'center'},
+  headerTitle: {color: 'white',fontSize: 24,fontWeight: 'bold', marginBottom: 10},
+  nav: {flexDirection: 'row',justifyContent: 'space-around'},
   navButton: {paddingVertical: 8,paddingHorizontal: 12,borderRadius:4},
   navButtonActive: {backgroundColor: '#0066cc'},
   navButtonText: {color: 'white', fontWeight: 'bold'},
-  section: {marginBottom: 20},
-  title: {fontSize: 20,fontWeight: 'bold',marginBottom: 10},
+  content:{ padding:20, flexGrow: 1 },
+  section: {marginBottom: 20 },
+  title: {fontSize: 20,fontWeight: 'bold', marginBottom: 10 },
   input: {
-    backgroundColor: '#white',
-    borderColor: '#ccc',
     borderWidth: 1,
+    borderColor: '#ccc',
+    borderRadius: 1,
+    paddingHorizontal: 10,
     paddingVertical: 8,
     borderRadius: 4,
     marginBottom: 15,
@@ -139,6 +143,8 @@ function Footer() {
     borderRadius: 6,
     alignItems: 'center',
   },
-  buttonText: {color: '#fff', fontSize: 16, fontWeight: 'bold'},
-  footer: {backgroundColor: '#00264d', padding: 15, alignItems: 'center'},
+  buttonText: {color: 'white', fontWeight: 'bold', fontSize: 16},
+  footer: {backgroundColor: '#00264d',padding: 15, alignItems: 'center'},
+
+  
 });
